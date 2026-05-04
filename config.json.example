@@ -1,0 +1,6 @@
+{
+  "auth_token": "paste-your-auth-token-here",
+  "ct0": "paste-your-ct0-here",
+  "max_posts_per_day": 4,
+  "headless": true
+}

@@ -244,4 +244,4 @@ If you need 100% reliability and have budget, use the official API. If you want 
 
 ## License
 
-Do whatever you want with this. It's a technique, not a product. The `post_x.py` script is included in the [PatchHive X Setup](https://github.com/patchhive/patchhive-x-setup) repo if you want the full source.
+Do whatever you want with this. It's a technique, not a product.

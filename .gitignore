@@ -1,0 +1,26 @@
+# Config with real credentials
+config.json
+
+# Auto-generated Playwright storage state
+x_state.json
+
+# Local post log (daily counter)
+post_log.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
